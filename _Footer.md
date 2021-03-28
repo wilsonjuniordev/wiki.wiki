@@ -1,0 +1,2 @@
+**Copyright 2021 Wilson Junior, Wiki Comandos Básicos | Todos os direitos reservados.**  
+[Site Pessoal](http://wilsonjunior.net) | [Blog](http://blog.wilsonjunior.net) | [LinkedIn](https://www.linkedin.com/in/wilsonjuniorwj/)
