@@ -20,7 +20,7 @@
   * O Git é um sistema de controle de versão. Nos ajuda a controlar o fluxo de novas funcionalidades e correções entre vários desenvolvedores no mesmo projeto.
 * [Comandos básicos do Linux](https://github.com/wilsonjuniorwj/wiki/wiki/comandos-basicos-linux)
   * O terminal do Linux é chsamado frequentemente de linha de comando ou shell. A maioria das coisas em Linux podem ser feitas usando a linha de comando.
-* [Comandos básicos do Maven](https://github.com/wilsonjuniorwj/wiki/wiki/comandos-basicos-maven)
+* [Comandos básicos do Maven](https://github.com/wilsonjuniordev/wiki/wiki/comandos-basicos-maven)
   * O Maven é uma ferramenta desenvolvida pela Apache, serve para gerenciar as dependências, padronizar e automatizar seus builds. Já o pom.xml é o arquivo de configuração do Maven.
 
 
